@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="rgb(217,217,217)">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Этажи — недвижимость в Челябинске</title>
+  <meta name="description" content="Концепт сайта «Этажи» в Челябинске. Подбор квартир, новостроек и загородных домов, покупка и аренда.">
+  <link rel="icon" href="favicon.svg">
+  <link rel="preload" as="font" type="font/woff2" href="fonts/onest-cyrillic.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="fonts/onest-latin.woff2" crossorigin>
+  <link rel="preload" as="image" href="images/tower.webp">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="catalog.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="up-right" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M1 12h21M13 3l9 9-9 9"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21 3.8 13C-2.8 6 6.1-.4 11.1 4.9l.9 1 .9-1C18-0.4 26.8 6 20.2 13Z"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m3 3 18 18M3 21 21 3"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M1 12h22M12 1v22"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M4 8l8 8 8-8"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="8"/><path d="m16 16 6 6"/></symbol>
+  </svg>
+  <a href="#catalog" class="skip">Перейти к каталогу</a>
+  <main>
+    <div class="intro" id="home">
+      <section class="stage" aria-labelledby="headline">
+        <div class="lines" aria-hidden="true"><i></i></div>
+        <header class="mast">
+          <div class="identity">
+            <a href="#home" class="brand" aria-label="Этажи — на главную"></a>
+            <div class="local"><i></i>Челябинск<span id="time"></span></div>
+          </div>
+          <div class="links">
+            <span class="tagline">(Агентство<br> недвижимости)</span>
+            <span class="menu-label">Меню</span>
+            <nav aria-label="Основное меню">
+              <a href="#catalog" data-roll>Каталог</a>
+              <a href="#services" data-roll>Услуги</a>
+              <a href="#about" data-roll>О компании</a>
+            </nav>
+            <button class="contact-link" data-contact><span data-roll>Связаться</span><svg><use href="#up-right"/></svg></button>
+            <button class="menu-button" aria-label="Открыть меню" aria-controls="menu-dialog"><i></i></button>
+          </div>
+        </header>
+        <h1 id="headline"><span>Недвижимость</span><span>в Челябинске<span class="stop">.</span></span></h1>
+        <div class="lead">
+          <div class="actions">
+            <a class="button primary" href="#catalog"><span>Подобрать жильё</span><svg><use href="#up-right"/></svg></a>
+            <a class="button" href="https://chel.etagi.com/for_the_seller/" target="_blank" rel="noopener"><span>Продать</span><svg><use href="#up-right"/></svg></a>
+          </div>
+          <p><strong>Покупка, продажа и аренда жилья.</strong><br>Поможем выбрать район, организуем показы и&nbsp;проверим документы перед сделкой.</p>
+        </div>
+        <div class="chooser">
+          <div class="chooser-top">
+            <span>Тип недвижимости</span>
+            <a class="faves-link" href="#catalog" data-saved><svg><use href="#heart"/></svg>Избранное (<span class="saved-count">0</span>)</a>
+          </div>
+          <div class="models">
+            <a class="model active" href="#catalog" data-type="new">
+              <img src="art/tower.svg" alt="" width="160" height="128">
+              <span>Новостройки<svg><use href="#up-right"/></svg></span>
+            </a>
+            <a class="model" href="#catalog" data-type="flat">
+              <img src="art/block.svg" alt="" width="160" height="128">
+              <span>Вторичка<svg><use href="#up-right"/></svg></span>
+            </a>
+            <a class="model" href="#catalog" data-type="house">
+              <img src="art/house.svg" alt="" width="160" height="128">
+              <span>Дома<svg><use href="#up-right"/></svg></span>
+            </a>
+          </div>
+        </div>
+        <div class="showcase" aria-roledescription="Карусель" aria-label="Виды недвижимости">
+          <div class="picture">
+            <a href="#catalog" class="feature" aria-label="Перейти в новостройки">
+              <img class="visible" src="images/tower.webp" alt="Свет заката на закруглённых балконах новостройки" fetchpriority="high" width="1800" height="1460">
+              <img src="images/sun.webp" alt="Гостиная с большими окнами" width="1600" height="1067">
+              <img src="images/house.webp" alt="Двухэтажный загородный дом среди сосен" width="1600" height="1067">
+              <span class="view-hint"><svg><use href="#up-right"/></svg></span>
+            </a>
+            <div class="slideshow-bar">
+              <div class="counter" aria-live="polite" aria-atomic="true"><span id="slide-num">01</span><span class="counter-line"></span><span>03</span></div>
+              <div class="arrows">
+                <button aria-label="Предыдущее фото" data-step="-1"><svg class="back"><use href="#arrow"/></svg></button>
+                <button aria-label="Следующее фото" data-step="1"><svg><use href="#arrow"/></svg></button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="story" inert>
+          <span>(<span id="chapter">01</span> / 03)</span>
+          <h2 id="story-title">Новостройки</h2>
+          <p id="story-copy"></p>
+          <a class="button primary" href="#catalog" id="story-link">К предложениям<svg><use href="#arrow"/></svg></a>
+        </div>
+      </section>
+    </div>
+
+    <section id="catalog" class="split dark" aria-labelledby="catalog-heading">
+      <div class="aside">
+        <span class="kicker">(Челябинск и область)</span>
+        <h2 id="catalog-heading">Каталог</h2>
+        <div class="deal" role="group" aria-label="Сделка">
+          <button data-deal="buy" aria-pressed="true">Купить</button>
+          <button data-deal="rent" aria-pressed="false">Снять</button>
+          <button data-deal="saved" aria-pressed="false"><svg><use href="#heart"/></svg> <span class="saved-count">0</span><span class="sr"> в избранном</span></button>
+        </div>
+        <form id="filter" autocomplete="off">
+          <label class="field"><span>Тип жилья</span>
+            <select name="type" aria-label="Тип жилья">
+              <option value="">Все объекты</option>
+              <option value="new">Новостройки</option>
+              <option value="flat">Вторичка</option>
+              <option value="house">Дома</option>
+            </select><svg><use href="#down"/></svg>
+          </label>
+          <label class="field"><span>Комнаты</span>
+            <select name="rooms" aria-label="Комнаты">
+              <option value="">Любые</option>
+              <option value="0">Студия</option>
+              <option value="1">1 комната</option>
+              <option value="2">2 комнаты</option>
+              <option value="3">3 комнаты</option>
+              <option value="4">4 и больше</option>
+            </select><svg><use href="#down"/></svg>
+          </label>
+          <label class="field"><span>Бюджет до</span><input name="price" placeholder="Любой" inputmode="numeric" maxlength="14" aria-label="Бюджет до, в рублях"><b>₽</b></label>
+          <label class="field"><span>Площадь от</span><input name="area" placeholder="Любая" inputmode="numeric" maxlength="4" aria-label="Площадь от, в квадратных метрах"><b>м²</b></label>
+          <label class="field"><input name="place" aria-label="Район или улица" placeholder="Район или улица" type="search"><svg><use href="#search"/></svg></label>
+          <button class="reset" type="reset">Сбросить фильтры</button>
+        </form>
+        <p class="notice">Цены и адреса приведены для примера.<br><a id="real" href="https://chel.etagi.com/realty/" target="_blank" rel="noopener">Актуальные объявления <svg><use href="#up-right"/></svg></a></p>
+      </div>
+      <div class="results">
+        <div class="results-bar">
+          <span id="found" role="status"></span>
+          <div class="sort"><select aria-label="Сортировка" id="sort"><option value="">По умолчанию</option><option value="asc">Сначала дешевле</option><option value="desc">Сначала дороже</option><option value="area">Сначала просторнее</option></select><svg><use href="#down"/></svg></div>
+        </div>
+        <div id="cards"></div>
+        <button id="more" class="more">Показать ещё<svg><use href="#plus"/></svg></button>
+      </div>
+    </section>
+    <section id="services" class="split services" aria-labelledby="services-title">
+      <div class="aside"><span class="kicker">(Услуги)</span><h2 id="services-title">Чем можем помочь</h2></div>
+      <div class="service-list">
+        <details open>
+          <summary>Продать жильё<svg><use href="#plus"/></svg></summary>
+          <div class="service-detail"><img loading="lazy" src="images/windows.webp" alt="Окно с видом на жилой квартал">
+            <div><p>Сравним похожие предложения в вашем районе, обсудим цену и подготовим квартиру к съёмке. Возьмём на себя звонки и показы.</p>
+            <a href="https://chel.etagi.com/for_the_seller/" target="_blank" rel="noopener" class="button primary">Оценить жильё<svg><use href="#up-right"/></svg></a></div>
+          </div>
+        </details>
+        <details>
+          <summary>Рассчитать ипотеку<svg><use href="#plus"/></svg></summary>
+          <div class="service-detail"><img loading="lazy" src="images/park.webp" alt="Фасад дома на закате">
+            <div><p>Укажите стоимость жилья, первый взнос и срок кредита в калькуляторе «Этажей». Меняйте условия, чтобы сравнить ежемесячные платежи.</p>
+            <a href="https://chel.etagi.com/ipoteka/calculator/" target="_blank" rel="noopener" class="button primary">Открыть калькулятор<svg><use href="#up-right"/></svg></a></div>
+          </div>
+        </details>
+        <details>
+          <summary>Сдать квартиру<svg><use href="#plus"/></svg></summary>
+          <div class="service-detail"><img loading="lazy" src="images/olive.webp" alt="Интерьер меблированной квартиры">
+            <div><p>Поможем определить арендную плату, найдём жильцов и подготовим договор. При передаче ключей составим опись имущества.</p>
+            <a href="https://chel.etagi.com/for_the_lessor/" target="_blank" rel="noopener" class="button primary">Сдать жильё<svg><use href="#up-right"/></svg></a></div>
+          </div>
+        </details>
+        <details>
+          <summary>Найти помещение<svg><use href="#plus"/></svg></summary>
+          <div class="service-detail"><img loading="lazy" src="images/slope.webp" alt="Современный офисный центр">
+            <div><p>Подберите офис, торговую площадь или склад в Челябинске. В каталоге коммерческой недвижимости есть варианты покупки и аренды.</p>
+            <a href="https://chel.etagi.com/commerce/" target="_blank" rel="noopener" class="button primary">Для бизнеса<svg><use href="#up-right"/></svg></a></div>
+          </div>
+        </details>
+      </div>
+    </section>
+    <section id="about" class="split about" aria-labelledby="about-title">
+      <div class="aside"><span class="kicker">(О компании)</span><div class="year">2000 <span>год основания компании</span></div></div>
+      <div class="about-body">
+        <h2 id="about-title">«Этажи» в Челябинске</h2>
+        <p>Встретимся в офисе на улице Труда. Обсудим переезд, посмотрим планировки и&nbsp;выберем квартиры для показа.</p>
+        <div class="office">
+          <a href="https://chel.etagi.com/contacts/" target="_blank" rel="noopener">ул. Труда, 160<svg><use href="#up-right"/></svg><small>Каждый день с 8 до 20</small></a>
+          <a href="tel:+73512501750">+7 (351) 250-17-50</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <a href="#home" class="brand" aria-label="Этажи — на главную"></a>
+    <p>Дизайн-концепт · <a href="https://chel.etagi.com/" target="_blank" rel="noopener">Официальный сайт<svg><use href="#up-right"/></svg></a></p>
+    <a href="#home">Наверх<svg class="up"><use href="#arrow"/></svg></a>
+  </footer>
+  <dialog id="menu-dialog" class="sheet" aria-label="Меню">
+    <div class="sheet-head">Меню<button data-close aria-label="Закрыть меню"><svg><use href="#close"/></svg></button></div>
+    <nav aria-label="Разделы сайта">
+      <a href="#catalog">Каталог</a><a href="#catalog" data-saved>Избранное (<span class="saved-count">0</span>)</a>
+      <a href="#services">Услуги</a><a href="#about">О компании</a>
+    </nav>
+    <a href="tel:+73512501750">+7 (351) 250-17-50</a>
+  </dialog>
+  <dialog id="contacts" class="sheet" aria-labelledby="contact-title">
+    <div class="sheet-head">Челябинск<button data-close aria-label="Закрыть контакты"><svg><use href="#close"/></svg></button></div>
+    <h2 id="contact-title">Связаться<br>с «Этажами»</h2>
+    <a class="phone" href="tel:+73512501750">+7 (351) 250-17-50<svg><use href="#up-right"/></svg></a>
+    <p>Челябинск, ул. Труда, 160<br>Ежедневно с 8:00 до 20:00</p>
+    <a class="button primary" href="https://chel.etagi.com/contacts/" target="_blank" rel="noopener">Контакты и карта<svg><use href="#up-right"/></svg></a>
+  </dialog>
+  <dialog id="detail" aria-labelledby="detail-title"></dialog>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "stageexmp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node tests/local.cjs",
+    "test": "node tests/catalog.cjs && node tests/accessibility.cjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "playwright-core": "1.66.1"
+  }
+}
